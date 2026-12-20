@@ -59154,5 +59154,51 @@
         ]
       }
     ]
+  },
+  {
+    "id": 1287,
+    "date": "2026-12-20",
+    "answers": [
+      {
+        "level": 0,
+        "group": "BALLPARK AREAS",
+        "members": [
+          "BLEACHERS",
+          "BULLPEN",
+          "DUGOUT",
+          "MOUND"
+        ]
+      },
+      {
+        "level": 1,
+        "group": "LIP MAKEUP FORMATS",
+        "members": [
+          "CRAYON",
+          "GLOSS",
+          "LINER",
+          "STAIN"
+        ]
+      },
+      {
+        "level": 2,
+        "group": "MEMBER OF A LOS ANGELES PRO SPORTS TEAM",
+        "members": [
+          "ANGEL",
+          "CLIPPER",
+          "KING",
+          "RAM"
+        ]
+      },
+      {
+        "level": 3,
+        "group": "STARTING WITH MINOR IMPERFECTIONS",
+        "members": [
+          "CHIPMUNK",
+          "DENTIST",
+          "DINGHY",
+          "NICKEL"
+        ]
+      }
+    ]
   }
 ]
