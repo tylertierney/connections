@@ -59384,5 +59384,51 @@
         ]
       }
     ]
+  },
+  {
+    "id": 1292,
+    "date": "2026-12-25",
+    "answers": [
+      {
+        "level": 0,
+        "group": "FAMOUSLY UNIQUE THINGS",
+        "members": [
+          "DNA",
+          "FINGERPRINT",
+          "ZEBRA STRIPES",
+          "❄️"
+        ]
+      },
+      {
+        "level": 1,
+        "group": "FEEL A STRONG DESIRE (FOR)",
+        "members": [
+          "ACHE",
+          "LONG",
+          "YEARN",
+          "🌲"
+        ]
+      },
+      {
+        "level": 2,
+        "group": "WORDS IN VERB TENSE NAMES",
+        "members": [
+          "FUTURE",
+          "PAST",
+          "PERFECT",
+          "🎁"
+        ]
+      },
+      {
+        "level": 3,
+        "group": "FIRST WORDS IN U.S. STATE CAPITAL NAMES",
+        "members": [
+          "BATON",
+          "LITTLE",
+          "SAINT",
+          "🎅🏻"
+        ]
+      }
+    ]
   }
 ]
