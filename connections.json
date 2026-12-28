@@ -59522,5 +59522,51 @@
         ]
       }
     ]
+  },
+  {
+    "id": 1295,
+    "date": "2026-12-28",
+    "answers": [
+      {
+        "level": 0,
+        "group": "SMALL BIT OF LIQUID",
+        "members": [
+          "BEAD",
+          "DROP",
+          "GLOBULE",
+          "TEAR"
+        ]
+      },
+      {
+        "level": 1,
+        "group": "THINGS SUSPENDED OVERHEAD",
+        "members": [
+          "CHANDELIER",
+          "MISTLETOE",
+          "MOBILE",
+          "PIÑATA"
+        ]
+      },
+      {
+        "level": 2,
+        "group": "STRUCTURAL SUPPORTS",
+        "members": [
+          "BRACE",
+          "POST",
+          "STRUT",
+          "STUD"
+        ]
+      },
+      {
+        "level": 3,
+        "group": "EMBROIDERY SUPPLIES",
+        "members": [
+          "FABRIC",
+          "FLOSS",
+          "HOOP",
+          "NEEDLE"
+        ]
+      }
+    ]
   }
 ]
